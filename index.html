@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sasi Bakery & Café | Handcrafted Sourdough & Specialty Coffee</title>
+  <meta name="description" content="Experience the finest 36-hour slow-fermented sourdough, fresh laminated pastries, and organic single-origin specialty coffee in Indiranagar, Bangalore.">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- TOAST CONTAINER FOR DYNAMIC ALERTS -->
+  <div class="toast-container"></div>
+
+  <!-- FLOATING ACTION BUTTONS (Quick WhatsApp & Call) -->
+  <div class="floating-actions">
+    <a href="https://wa.me/919482663438?text=Hi! I would like to inquire about Sasi Bakery." class="floating-btn floating-whatsapp" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp" id="floating-whatsapp-btn">
+      <span>💬</span>
+    </a>
+    <a href="tel:+919482663438" class="floating-btn floating-call" title="Call Us Now" id="floating-call-btn">
+      <span>📞</span>
+    </a>
+  </div>
+
+  <!-- HEADER & NAVIGATION -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="nav-logo">
+        <span class="logo-icon">🥐</span> Sasi <span>Artisan</span>
+      </a>
+      
+      <button class="mobile-nav-toggle" aria-label="Toggle menu" id="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navigation-list">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#reserve">Reservations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Crafted by Hand.<br>Baked with Passion.</h1>
+        <p>A neighborhood bakery and specialty coffee shop dedicated to the art of wild yeast sourdough, hand-laminated pastries, and organic single-origin coffee.</p>
+        <div class="hero-btn-group">
+          <a href="#menu" class="btn btn-primary" id="hero-menu-cta">Explore Menu</a>
+          <a href="#reserve" class="btn btn-secondary" id="hero-booking-cta">Book A Table</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="section-padding reveal" id="features">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Why Choose Sasi</span>
+        <h2 class="section-title">The Artisan Standard</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card text-center">
+          <div class="feature-icon">🌾</div>
+          <h3>Crafted by Hand</h3>
+          <p>Our sourdough undergoes a slow 36-hour wild yeast fermentation, developing complex flavors and superior digestibility.</p>
+        </div>
+        <div class="feature-card text-center">
+          <div class="feature-icon">☕</div>
+          <h3>Locally Sourced</h3>
+          <p>We partner directly with family-owned estates in Coorg to source premium organic coffee beans, roasted locally in small batches.</p>
+        </div>
+        <div class="feature-card text-center">
+          <div class="feature-icon">🌱</div>
+          <h3>Organic & Pure</h3>
+          <p>We use 100% organic flour, unrefined sugars, and seasonal ingredients. No additives, no preservatives—ever.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section-padding about reveal" id="about">
+    <div class="container about-wrapper">
+      <div class="about-images">
+        <img src="assets/images/hero_bg.png" alt="Sasi Cafe Cozy Seating" class="about-img-main">
+        <div class="about-badge">
+          <span class="num">EST.</span>
+          <span class="txt">2020</span>
+        </div>
+      </div>
+      <div class="about-info">
+        <span class="section-subtitle">Our Philosophy</span>
+        <h2>Slow Food & Community</h2>
+        <p class="lead">We believe that great food takes time. That's why we rise at 3:00 AM every day to hand-shape our breads and fire up the espresso machine.</p>
+        <p>Sasi Bakery started as a simple home baking project. Today, it stands as a cozy sanctuary in the heart of Bangalore where neighbors connect over freshly baked pastries, outstanding coffee, and authentic local hospitality.</p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <h4>36h</h4>
+            <p>Fermentation</p>
+          </div>
+          <div class="stat-item">
+            <h4>100%</h4>
+            <p>Organic Flour</p>
+          </div>
+          <div class="stat-item">
+            <h4>12k+</h4>
+            <p>Happy Locals</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section class="section-padding reveal" id="menu">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Handcrafted Offerings</span>
+        <h2 class="section-title">Explore Our Daily Menu</h2>
+      </div>
+
+      <!-- Menu Navigation Tabs -->
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-filter="all" id="btn-filter-all">All Items</button>
+        <button class="tab-btn" data-filter="coffee" id="btn-filter-coffee">Specialty Coffee</button>
+        <button class="tab-btn" data-filter="bread" id="btn-filter-bread">Artisan Bread</button>
+        <button class="tab-btn" data-filter="pastries" id="btn-filter-pastries">Hand-Laminated Pastries</button>
+        <button class="tab-btn" data-filter="brunch" id="btn-filter-brunch">All-Day Brunch</button>
+      </div>
+
+      <!-- Dynamic Menu Grid -->
+      <div class="menu-grid" id="menu-items-grid">
+        <!-- Fallback Static Items for SEO & initial load -->
+        <div class="menu-item">
+          <img src="assets/images/coffee.png" alt="Signature Espresso" class="menu-item-img">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4 class="menu-item-name">Signature Espresso</h4>
+              <span class="menu-item-price">$4.00</span>
+            </div>
+            <p class="menu-item-desc">Our house blend double shot, extracted to perfection with tasting notes of milk chocolate and caramel.</p>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="assets/images/sourdough.png" alt="Classic Country Sourdough" class="menu-item-img">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4 class="menu-item-name">Classic Country Sourdough</h4>
+              <span class="menu-item-price">$8.50</span>
+            </div>
+            <p class="menu-item-desc">Our 36-hour slow fermented wild yeast sourdough with a dark, blistered crust.</p>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="assets/images/pastries.png" alt="Butter Croissant" class="menu-item-img">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4 class="menu-item-name">Butter Croissant</h4>
+              <span class="menu-item-price">$4.25</span>
+            </div>
+            <p class="menu-item-desc">Traditional French laminated pastry, crisp on the outside, light and buttery inside.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section class="section-padding reveal" id="gallery">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Visual Delights</span>
+        <h2 class="section-title">Fresh From the Oven</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="assets/images/sourdough.png" alt="Artisan Bread Loaf">
+          <div class="gallery-overlay">
+            <span>Signature Sourdough</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/coffee.png" alt="Pouring Latte Art Coffee">
+          <div class="gallery-overlay">
+            <span>Specialty Coffee Art</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/pastries.png" alt="Laminated Croissant Pastries">
+          <div class="gallery-overlay">
+            <span>Handmade Pastries</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="section-padding testimonials reveal" id="reviews">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Testimonials</span>
+        <h2 class="section-title">Loved by Our Neighborhood</h2>
+      </div>
+      
+      <div class="carousel-container">
+        <div class="carousel-track">
+          <div class="testimonial-card">
+            <span class="quote-icon">“</span>
+            <p class="testimonial-text">"The Sourdough bread here is life-changing. It has the perfect crust and an incredibly soft interior. Pair it with their flat white, and you have the absolute best breakfast in town!"</p>
+            <div class="testimonial-author">
+              <h5>Aditi Sharma</h5>
+              <p>Indiranagar Resident</p>
+            </div>
+          </div>
+          
+          <div class="testimonial-card">
+            <span class="quote-icon">“</span>
+            <p class="testimonial-text">"Sasi is my absolute favorite spot to work from. The aesthetics are gorgeous, the staff is welcoming, and their Lavender Oat Latte is hands down the best I've ever had."</p>
+            <div class="testimonial-author">
+              <h5>Rohan Mehta</h5>
+              <p>Freelance Designer</p>
+            </div>
+          </div>
+          
+          <div class="testimonial-card">
+            <span class="quote-icon">“</span>
+            <p class="testimonial-text">"You can taste the dedication in every single flake of their croissants. The level of lamination is top-notch, matching the best patisseries in Paris. Highly recommended!"</p>
+            <div class="testimonial-author">
+              <h5>Chef Pierre Dubois</h5>
+              <p>Culinary Consultant</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="carousel-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATIONS SECTION -->
+  <section class="section-padding reveal" id="reserve">
+    <div class="container booking-section">
+      <div class="form-wrapper">
+        <h3>Reserve A Table</h3>
+        <form id="bookingForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="bkName">Full Name</label>
+              <input type="text" id="bkName" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="bkEmail">Email Address</label>
+              <input type="email" id="bkEmail" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="bkPhone">Phone Number</label>
+              <input type="tel" id="bkPhone" placeholder="+91 98765 43210" required>
+            </div>
+            <div class="form-group">
+              <label for="bkGuests">Number of Guests</label>
+              <select id="bkGuests" required>
+                <option value="" disabled selected>Select Guests</option>
+                <option value="1 Guest">1 Guest</option>
+                <option value="2 Guests">2 Guests</option>
+                <option value="3 Guests">3 Guests</option>
+                <option value="4 Guests">4 Guests</option>
+                <option value="5 Guests">5 Guests</option>
+                <option value="6+ Guests">6+ Guests (Enquiry)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="bkDate">Date</label>
+              <input type="date" id="bkDate" required>
+            </div>
+            <div class="form-group">
+              <label for="bkTime">Time Slot</label>
+              <select id="bkTime" required>
+                <option value="" disabled selected>Select Time</option>
+                <option value="08:00 AM">08:00 AM - Breakfast</option>
+                <option value="09:30 AM">09:30 AM - Breakfast</option>
+                <option value="11:00 AM">11:00 AM - Brunch</option>
+                <option value="12:30 PM">12:30 PM - Lunch</option>
+                <option value="02:00 PM">02:00 PM - Coffee & Dessert</option>
+                <option value="04:00 PM">04:00 PM - Coffee & Dessert</option>
+                <option value="05:30 PM">05:30 PM - Evening Snack</option>
+              </select>
+            </div>
+            <div class="form-group full-width">
+              <label for="bkNotes">Special Requests (Optional)</label>
+              <textarea id="bkNotes" rows="3" placeholder="Allergies, high chair request, window seat..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-accent" id="booking-submit-btn">Confirm Reservation</button>
+        </form>
+      </div>
+
+      <div class="info-wrapper">
+        <div class="contact-info-block">
+          <h3>Visit Our Sanctuary</h3>
+          <div class="info-item">
+            <span class="info-item-icon">📍</span>
+            <div>
+              <h5>Location</h5>
+              <p>12th Main Rd, Indiranagar, Bangalore, Karnataka 560038</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-item-icon">🕒</span>
+            <div>
+              <h5>Hours of Operation</h5>
+              <p>Tuesday – Sunday: 7:30 AM – 7:30 PM<br><em>Closed on Mondays</em></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-item-icon">✉️</span>
+            <div>
+              <h5>Enquiries</h5>
+              <p>hello@Sasiartisan.com<br>+91 94826 63438</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Mockup -->
+        <div class="map-wrapper">
+          <div class="map-mock">
+            <div class="map-mock-bg">
+              <span class="map-pin">📍</span>
+              <p>Sasi Bakery & Café</p>
+              <span>12th Main Rd, Indiranagar, Bangalore</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / SEND A MESSAGE SECTION -->
+  <section class="section-padding reveal" id="contact" style="background-color: var(--bg-secondary);">
+    <div class="container" style="max-width: 800px;">
+      <div class="text-center" style="margin-bottom: 40px;">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title">Drop Us a Line</h2>
+        <p style="color: var(--text-secondary);">Have a question about our menu, custom catering, or workshops? Send us a message and we will respond within 24 hours.</p>
+      </div>
+
+      <form id="contactForm" style="background: var(--white); padding: 40px; border-radius: var(--border-radius-lg); box-shadow: var(--shadow-sm); border: 1px solid rgba(30,19,17,0.01);" novalidate>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+          <div class="form-group">
+            <label for="ctName">Your Name</label>
+            <input type="text" id="ctName" placeholder="Jane Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="ctEmail">Your Email</label>
+            <input type="email" id="ctEmail" placeholder="jane@example.com" required>
+          </div>
+        </div>
+        <div class="form-group" style="margin-bottom: 24px;">
+          <label for="ctMessage">Your Message</label>
+          <textarea id="ctMessage" rows="5" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" id="contact-submit-btn" style="width: 100%;">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h3>Sasi <span>Artisan</span></h3>
+          <p>Handcrafting fresh sourdough and brewing premium organic single-origin specialty coffees for the Bangalore community since 2020.</p>
+          <div class="social-links">
+            <a href="https://instagram.com" class="social-link" target="_blank" rel="noopener noreferrer">📷</a>
+            <a href="https://facebook.com" class="social-link" target="_blank" rel="noopener noreferrer">📘</a>
+            <a href="https://twitter.com" class="social-link" target="_blank" rel="noopener noreferrer">🐦</a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#menu">Daily Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#reserve">Reservations</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#about">FAQs</a></li>
+            <li><a href="#about">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4>Stay Fresh</h4>
+          <p>Subscribe to receive news about freshly baked specials, weekend brunches, and sourdough workshops.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your Email Address" required aria-label="Email Address">
+            <button type="submit" aria-label="Subscribe">➔</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sasi Bakery & Café. All rights reserved.</p>
+        <p>Designed with passion for the Future Interns program.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
